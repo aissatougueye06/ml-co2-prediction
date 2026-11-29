@@ -10,6 +10,7 @@ Application des méthodes de la Machine Learning Specialization (DeepLearning.AI
 - **`02-regression-multiple.ipynb`** — régression multiple (masse, puissance, boîte de vitesses). Détection de deux fuites de données, dédoublonnage des variantes d'homologation, feature engineering, diagnostic des résidus et domaine de validité.
 - **`03-classification.ipynb`** — le véhicule dépasse-t-il le seuil du malus écologique (131 g/km) ? Deux approches comparées sur les diesels et les essences : classer directement (régression logistique), ou prédire le CO₂ par régression multiple puis appliquer le seuil. Pipelines scikit-learn (`ColumnTransformer`, one-hot, terme quadratique, normalisation), découpage commun stratifié, métriques de classification, analyse des erreurs et robustesse sur plusieurs découpages.
 - **`04-arbres-boosting.ipynb`** — arbre de décision, forêt aléatoire et boosting (HistGradientBoosting, XGBoost) sur les essences, comparés à la régression utilisée dans `co2-api`. Découpage par configuration (`GroupKFold`, `GroupShuffleSplit`) pour neutraliser les véhicules jumeaux, recherche d'hyperparamètres, comparaison appariée pli par pli, erreur par tranche de puissance et limites d'extrapolation des arbres.
+- **`sql/01-fondamentaux.ipynb`** — l'exploration et le dédoublonnage repris en SQL (DuckDB) : vue nettoyée, agrégats, valeurs manquantes, taux de réplicats, et les configurations partagées à l'origine de la fuite de données du notebook 04.
 
 Les fonctions de chargement et de préparation des données (`charger`, `preparer`) sont dans `preparation.py`, copie de celle de co2-api.
 
@@ -69,7 +70,7 @@ jupyter lab
 
 ## Stack
 
-Python 3.11+ · pandas · numpy · matplotlib · scikit-learn · XGBoost
+Python 3.11+ · pandas · numpy · matplotlib · scikit-learn · XGBoost · SQL (DuckDB)
 
 
 ## Voir aussi
